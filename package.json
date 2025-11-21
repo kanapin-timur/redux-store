@@ -1,6 +1,7 @@
 {
   "name": "redux-store",
   "version": "0.1.0",
+  "homepage": "https://kanapin-timur.github.io/redux-store/",
   "private": true,
   "dependencies": {
     "@reduxjs/toolkit": "^2.8.2",
@@ -24,7 +25,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -45,6 +48,7 @@
     ]
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "tailwindcss": "^3.4.17"
   }
 }
